@@ -45,4 +45,4 @@ The project is structured into modular packages for clean separation of concerns
 ### Installation & Execution
 1. **Clone the Repository**:
    ```bash
-   git clone [https://github.com/yourusername/supermarket-management-system.git](https://github.com/yourusername/supermarket-management-system.git)
+   git clone [[https://github.com/yourusername/supermarket-management-system.git](https://github.com/yourusername/supermarket-management-system.git)](https://github.com/auth-csd-oop-2024/mymarket-4705-4702.git)
