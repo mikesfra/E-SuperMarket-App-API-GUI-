@@ -30,14 +30,3 @@ The code is split into packages:
 - `menu` — the `Items` class and the `Menu` controller for product operations
 - `Users` — `Admin`/`Customer` hierarchy, plus `Cart` and `History`
 
-## Getting started
-
-### Requirements
-- JDK 8 or later
-- `Admin.txt`, `Customer.txt`, and `hot.txt` must exist in the root directory, or the app won't start properly
-
-### Installation
-
-```bash
-git clone https://github.com/auth-csd-oop-2024/mymarket-4705-4702.git
-```
