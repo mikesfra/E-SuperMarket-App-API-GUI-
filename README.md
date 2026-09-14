@@ -1,48 +1,43 @@
 # Supermarket Inventory & Sales Management System
 
-A robust, desktop-based retail management system developed in **Java**. The application follows an Object-Oriented approach to manage product stock, customer orders, and sales data persistence using a dual-role interface for Administrators and Customers.
+A Java desktop app for managing a supermarket's inventory, orders, and sales. Built as a group project (2 people) for the OOP course at AUTH CSD, using an object-oriented approach with two user roles: Admin and Customer.
 
-## 🌟 Key Features
+## Features
 
-### 🛠 Administrative Tools
-* **Inventory Control**: Full CRUD capabilities to add, edit, and update products including title, category, price, and stock levels.
-* **Dynamic Categorization**: Products are organized into a multi-level hierarchy (e.g., Fresh Food → Fruits, Dairy → Yogurt).
-* **Stock Monitoring**: Specialized views to identify "Out of Stock" items instantly.
-* **Popularity Analytics**: Tracks and displays the most popular products based on customer purchase frequency ("Hot" items).
+### Admin side
+- Add, edit, and update products (title, category, price, stock)
+- Multi-level product categories (e.g. Fresh Food → Fruits, Dairy → Yogurt)
+- Quick view of out-of-stock items
+- Popularity tracking — see which products sell the most ("hot" items)
 
-### 🛒 Customer Experience
-* **Advanced Search**: Normalize-based search that ignores accents and case sensitivity to help users find products easily.
-* **Shopping Cart Management**: Add items with real-time stock validation to ensure availability before purchase.
-* **Order Completion**: Automatic calculation of total costs and stock deduction upon checkout.
-* **Personalized History**: Customers can view a detailed log of all their past transactions.
+### Customer side
+- Search that ignores accents and case, so it's easier to find what you're looking for
+- Shopping cart with real-time stock checks
+- Checkout with automatic total calculation and stock deduction
+- Purchase history per user
 
-### 🔐 Security & Persistence
-* **Authentication**: Secure login system with separate workflows for admins and registered customers.
-* **File-Based Storage**: All data (products, user credentials, shopping carts, and popularity logs) are persisted in `.txt` files.
-* **Session Handling**: Ensures that cart progress and history are saved locally when a user logs out or closes the application.
+### Login & data storage
+- Separate login flows for admins and customers
+- Data (products, user credentials, carts, popularity stats) is stored in `.txt` files
+- Cart and history persist between sessions
 
----
+## Project structure
 
-## 🏗 System Architecture
+The code is split into packages:
 
-The project is structured into modular packages for clean separation of concerns:
-* **`gui`**: Manages the Swing-based windows, dialogs, and interactive tables.
-* **`api`**: Handles the backend logic for authentication and command processing.
-* **`menu`**: Defines the `Items` blueprint and the `Menu` controller for product operations.
-* **`Users`**: Contains the hierarchy for `Admin` and `Customer`, along with `Cart` and `History` management.
+- `gui` — Swing windows, dialogs, and tables
+- `api` — authentication logic and command handling
+- `menu` — the `Items` class and the `Menu` controller for product operations
+- `Users` — `Admin`/`Customer` hierarchy, plus `Cart` and `History`
 
----
+## Getting started
 
-## 🚀 Getting Started
+### Requirements
+- JDK 8 or later
+- `Admin.txt`, `Customer.txt`, and `hot.txt` must exist in the root directory, or the app won't start properly
 
-### Prerequisites
-* **Java Development Kit (JDK) 8** or higher.
-* **Required Data Files**: Ensure the following files exist in the root directory for the app to function correctly:
-    * `Admin.txt`
-    * `Customer.txt`
-    * `hot.txt`
+### Installation
 
-### Installation & Execution
-1. **Clone the Repository**:
-   ```bash
-   git clone [[https://github.com/yourusername/supermarket-management-system.git](https://github.com/yourusername/supermarket-management-system.git)](https://github.com/auth-csd-oop-2024/mymarket-4705-4702.git)
+```bash
+git clone https://github.com/auth-csd-oop-2024/mymarket-4705-4702.git
+```
